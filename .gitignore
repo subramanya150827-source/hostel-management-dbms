@@ -1,0 +1,13 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Auto-generated SQLite database (created on first run from sql/schema.sql + sql/seed.sql)
+data/*.db
+data/*.db-journal
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
